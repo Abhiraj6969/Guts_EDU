@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Environment & Local Data
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+*credentials*.json
+*.db
+*.sqlite
+*.sqlite3
+data/
+logs/
+exports/
+docs/test-runs/
+resume.json
+last.json
+
+# Build & Packaging
+build/
+dist/
+*.exe
+*.zip
+*.wav
+*.mp4
+*.spec.bak
+film/
+HolographicAndroid/
+
+# IDE
+.vscode/
+.idea/
+.pytest_cache/
+.pytest-*/
+.ruff_cache/

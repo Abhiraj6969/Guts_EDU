@@ -1,0 +1,61 @@
+{
+  "iteration": 30,
+  "phase": "Desktop redesign shipped, wider vision partial",
+  "objective": "Accurate, fast, free and reliable classroom",
+  "previous_baseline": "CLASSROOM_REQUIREMENTS_AUDIT.md",
+  "selected_issue": "Classroom UI and visual hierarchy",
+  "root_cause": "Hardcoded dark styles and inactive controls reserving layout space",
+  "latest_benchmark": "INTERFACE_REPORT.md",
+  "last_verified_checkpoint": "test-runs/paper/tests.xml",
+  "tests_executed": [
+    "256 passed in 81.66 s",
+    "Standard and Studio offscreen walkthroughs passed",
+    "Packaged --check-interface exited 0",
+    "Three matching release hashes"
+  ],
+  "successful_improvements": [
+    "Responsive planning cards",
+    "Local SVG animation and motion preference",
+    "Light notes, teaching and report metrics"
+  ],
+  "failed_approaches": [
+    "First layout had a 1296 px minimum width. Resolved before release."
+  ],
+  "known_blockers": [
+    "Hindi and Hinglish ASR have errors and high latency. Factual corrections cover selected examples. Local speech can fall back to bilingual guidance. Clean-machine installation and human listening remain open.",
+    "Prior issues retained in KNOWN_ISSUES.md",
+    "Some curated Hinglish captions contain Devanagari. Physical display scaling pending."
+  ],
+  "remaining_requirements": "VISION_REQUIREMENTS.md",
+  "next_action": "Check the three-step lesson workflow and report at 125% and 150% Windows display scaling with keyboard navigation and long titles. Then separate Roman Hinglish captions from the curated ML speech script and retest Hindi and Hinglish speech.",
+  "rollback": "test-runs/paper/before.zip",
+  "rollback_sha256": "bf485e7904869727a659eeef83c158dd962a5e49734c5e1fe1cb34bb5672866f",
+  "recovery": "build/previous-ui.exe",
+  "files_modified": [
+    "ui/paper.py",
+    "ui/classroom_v6.py",
+    "ui/studio.py",
+    "ui/study_tools.py",
+    "app/education/visual_notes.py",
+    "app/education/ml_visual.py",
+    "main.py",
+    "benchmarks/ml_quality.py",
+    "benchmarks/paper_preview.py",
+    "scripts/refresh_paper.spec",
+    "docs/INTERFACE_REPORT.md",
+    "docs/DEVELOPMENT_STATE.json",
+    "docs/DEVELOPMENT_PROGRESS.md",
+    "docs/NEXT_ACTIONS.md",
+    "GUTS EDU.exe",
+    "GUTS EDU Tutor.exe",
+    "dist/GUTS_EDU.exe"
+  ],
+  "other_workspace_changes": [
+    "docs/test-runs/paper/ screenshots, logs, XML and source backup",
+    "build/paper-work/ and build/paper-release/"
+  ],
+  "recovery_note": "Pre-redesign source archive contains the earlier state. The previous binary covers the three identical launchers.",
+  "deployment_manifest": "docs/INTERFACE_REPORT.md",
+  "deployment": "GUTS EDU.exe",
+  "release_sha256": "F7A62F9B7B0E2D36985666BA38BF26951474BD0E0C9AFAF7F18D87C517471533"
+}

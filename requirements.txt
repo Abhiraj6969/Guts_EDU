@@ -1,0 +1,47 @@
+# Core Desktop UI & Async Integration
+PySide6>=6.7.0
+qasync>=0.27.1
+
+# Google Gemini AI (Live API + Reasoning)
+google-genai>=1.0.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+
+# Audio (Microphone + Playback + Neural TTS)
+sounddevice>=0.4.7
+numpy>=1.26.4
+edge-tts>=7.0.0
+
+# Vision & Screen Capture
+opencv-python>=4.10.0
+mss>=9.0.1
+pygetwindow>=0.0.9
+Pillow>=10.3.0
+
+# Documents, Math & Image Search
+PyMuPDF>=1.24.0
+sympy>=1.13.0
+plotly>=5.22.0
+httpx>=0.27.0
+aiohttp>=3.9
+duckduckgo-search>=6.0.0
+
+# Testing & Packaging
+pytest>=8.2.0
+pytest-asyncio>=0.23.0
+pyinstaller>=6.9.0
+
+# Local educational engine
+fastapi>=0.115
+uvicorn>=0.30
+websockets>=14
+faster-whisper>=1.2
+piper-tts>=1.3
+fsrs>=6,<7
+networkx>=3
+faiss-cpu>=1.9
+rank-bm25>=0.2
+python-multipart>=0.0.20
+psutil>=5.9
+google-auth-oauthlib>=1.2
+keyring>=25

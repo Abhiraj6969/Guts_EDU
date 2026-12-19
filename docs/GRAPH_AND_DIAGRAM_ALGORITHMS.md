@@ -1,0 +1,3 @@
+## V6.5 | Iteration 25 | 14 December 2026
+
+A bounded vertical chain has one layer per step. A shared rail shows related learning goals without asserting prerequisites. Use a labeled diamond for the photo consent decision, contrasting rows for patches and a chronological chain for ordered year labels. Uniform motion plots d = 2t at integer seconds from zero to five, explicitly illustrative. The existing derivative plot still samples a quadratic, tangent and secant. No eval, remote script or arbitrary SVG supplied by a model. Labels are escaped and wrapped. SVG strings use a 64-entry LRU in memory. Browser, DPI and long translated label coverage remain incomplete. General DAG routing and discontinuity handling remain open.

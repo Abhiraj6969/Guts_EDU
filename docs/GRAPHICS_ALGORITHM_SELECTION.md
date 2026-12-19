@@ -1,0 +1,3 @@
+## V7 Studio | Iteration 26 | 15 December 2026
+
+Canvas draws 158 projected spherical points and short edges on initial paint. Retained transforms rotate the layer with bounded monotonic delta time. One optional lit cube in a local View3D demonstrates depth. [Instancing](https://doc.qt.io/qt-6/quick3d-instancing.html) has little benefit for one mesh. A Loader removes the 3D layer when hidden or downgraded. No full-window effects, shadow maps, particle objects or [MultiEffect](https://doc.qt.io/qt-6/qml-qtquick-effects-multieffect.html) passes. Text remains at native resolution. More involved dynamic resolution and mesh levels are deferred until measurements justify them.

@@ -1,0 +1,5 @@
+## V7 Studio | Iteration 26 | 15 December 2026
+
+GUTS Studio.cmd sets GUTS_STUDIO=1 for the existing launcher. The same Classroom owns the plan, setup widgets, qasync loop, worker dispatch, streamed sections, voice and lesson state. ui/studio.py composes these controls with ui/hologram.py and local QML. V6.5 remains the default. Missing QML uses a static label. No AI or blocking provider calls in QML. GUI timers and signals own scene properties. The decorative scene is hidden during teaching. The classroom shows an independent speech level. No original assistant files or voice model weights were changed.
+
+The session report and atomic resume.json stay local in the active classroom data directory. A completed lesson clears its matching resume slot. Early completion hides the next batch button in Studio. Use New session and Resume lesson. Resuming opens review at the first unacknowledged slide with the original settings and a fresh timer. No recognition transcript or previous model conversation is restored.

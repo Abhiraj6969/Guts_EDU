@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-12",
+  "scope": "Inventory only. GPU use and model residency are dynamic. Source model cards and license terms need verification per artifact before redistribution. Unknown fields have no verified measurement. No external services probed.",
+  "recent_text_benchmark": "BENCHMARK_HISTORY.jsonl",
+  "speech_evidence": "test-runs/v52-multilingual-summary.json",
+  "models": [
+    {
+      "id": "qwen3:4b",
+      "runtime": "Ollama loopback",
+      "input": "text",
+      "capabilities": [
+        "text generation"
+      ],
+      "available": "installed",
+      "resident_at_snapshot": false,
+      "quantization": "Q4_K_M",
+      "artifact_bytes": 2497293931,
+      "memory_estimate_mib": 2600,
+      "compatibility": "desktop provider allowlist"
+    },
+    {
+      "id": "bge-m3:latest",
+      "runtime": "Ollama loopback",
+      "input": "text",
+      "capabilities": [
+        "embedding"
+      ],
+      "available": "installed",
+      "resident_at_snapshot": false,
+      "quantization": "F16",
+      "artifact_bytes": 1157672605,
+      "memory_estimate_mib": null,
+      "compatibility": "retrieval"
+    },
+    {
+      "id": "qwen3:1.7b",
+      "runtime": "Ollama loopback",
+      "input": "text",
+      "capabilities": [
+        "text generation"
+      ],
+      "available": "installed",
+      "resident_at_snapshot": false,
+      "quantization": "Q4_K_M",
+      "artifact_bytes": 1359293444,
+      "memory_estimate_mib": 1400,
+      "compatibility": "desktop provider allowlist"
+    },
+    {
+      "id": "gemma3:4b",
+      "runtime": "Ollama loopback",
+      "input": "text",
+      "capabilities": [
+        "text generation"
+      ],
+      "available": "installed",
+      "resident_at_snapshot": false,
+      "quantization": "Q4_K_M",
+      "artifact_bytes": 3350272403,
+      "memory_estimate_mib": 3400,
+      "compatibility": "desktop provider allowlist"
+    },
+    {
+      "id": "qwen3.5:4b",
+      "runtime": "Ollama loopback",
+      "input": "text",
+      "capabilities": [
+        "text generation"
+      ],
+      "available": "installed",
+      "resident_at_snapshot": false,
+      "quantization": "Q4_K_M",
+      "artifact_bytes": 3324173934,
+      "memory_estimate_mib": 3300,
+      "compatibility": "desktop provider allowlist"
+    },
+    {
+      "id": "qwen2.5-coder:7b",
+      "runtime": "Ollama loopback",
+      "input": "text",
+      "capabilities": [],
+      "available": "installed",
+      "resident_at_snapshot": false,
+      "quantization": "Q4_K_M",
+      "artifact_bytes": 4683087561,
+      "memory_estimate_mib": null,
+      "compatibility": "installed only"
+    },
+    {
+      "id": "base",
+      "capabilities": [
+        "ASR"
+      ],
+      "runtime": "faster-whisper CPU INT8",
+      "languages": "multilingual",
+      "input": "PCM",
+      "available": "previous speech benchmark"
+    },
+    {
+      "id": "small",
+      "capabilities": [
+        "ASR"
+      ],
+      "runtime": "faster-whisper CPU INT8",
+      "languages": "multilingual",
+      "input": "PCM",
+      "available": "previous speech benchmark"
+    },
+    {
+      "id": "en_US-lessac-medium",
+      "capabilities": [
+        "TTS"
+      ],
+      "runtime": "Piper",
+      "languages": "English",
+      "input": "text",
+      "available": "previous speech benchmark"
+    },
+    {
+      "id": "hi_IN-pratham-medium",
+      "capabilities": [
+        "TTS"
+      ],
+      "runtime": "Piper",
+      "languages": "Hindi",
+      "input": "text",
+      "available": "previous speech benchmark"
+    },
+    {
+      "id": "gemini-3.8-live",
+      "runtime": "external Gemini configuration",
+      "available": "unverified",
+      "privacy": "requires authorized external use"
+    },
+    {
+      "id": "gemini-3.6-flash",
+      "runtime": "external Gemini configuration",
+      "available": "unverified",
+      "privacy": "requires authorized external use"
+    }
+  ],
+  "desktop_repair_evidence": {
+    "date": "2026-12-13",
+    "path": "test-runs/repair-5.jsonl",
+    "desktop": "LocalTeacher and Ollama qwen3:1.7b",
+    "speech": "faster-whisper and Piper local assets",
+    "external_services_used": false,
+    "notes": "Inventory fields retain their original date. See repair-summary.json for measured residency. No runtime-wide model manager or verified external recovery."
+  },
+  "phase2_evidence": {
+    "speech": "test-runs/phase2-asr/replay.json",
+    "local": "test-runs/phase2-python.json",
+    "live": "Configured only. No remote verification.",
+    "promotion": false
+  },
+  "iteration_20": {
+    "local_default": "Qwen3 1.7B, automatic placement unless CPU override",
+    "local_inventory": "ollama list",
+    "resident_samples": "test-runs/i20-repeat.jsonl",
+    "speech": "test-runs/i20-speech-replay.jsonl",
+    "cloud": "No external access. Eligibility and session authorization not established."
+  }
+}
